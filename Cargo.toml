@@ -26,7 +26,7 @@ serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 serde_urlencoded = "0.7.1"
 sha2 = "0.11.1"
-social_networks_adapters = { git = "https://github.com/valeratrades/social_networks", rev = "4e0d30877a3592cac06ff67a5b6ac17ac045f194", features = ["youtube-reads"] } # past 0.5 it is not on crates.io; the first rev on v_flakes' pins
+social_networks_adapters = { git = "https://github.com/valeratrades/social_networks", rev = "1b21bdabf0d895539740c30d59da1592f6ff88e2", features = ["youtube-reads"] } # past 0.5 it is not on crates.io; the first rev on v_flakes' pins
 strum = { version = "0.28.0", features = ["derive"] }
 tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "signal", "time"] }
 tower = { version = "0.5.3", features = ["util"] }

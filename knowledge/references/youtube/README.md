@@ -1,6 +1,6 @@
 # YouTube, as the channels serve it
 
-- checked: 2026-11-18
+- checked: 2026-11-30
 - written by: `playbook pull yt sync`, which lists every video; `transcribe` ticks each it captures
 
 - spent: $7.01 over 51 watched, as their `shown.md` `cost:` lines state
@@ -15,6 +15,18 @@ every unticked line.
 
 ## eric — <https://www.youtube.com/@ericvelch>
 
+- [ ] [2026-11-30](https://www.youtube.com/watch?v=Ny5FA6hbaEg) I Tested 20+ Drop-servicing Niches, Heres How Much Money I Made
+- [ ] [2026-11-28](https://www.youtube.com/watch?v=0Zt69hO6yx8) I Turned $60 into $4,000 with my "Fake" Plumbing Company
+- [ ] [2026-11-27](https://www.youtube.com/watch?v=9DcScg61Z5k) I'm a complete r*tard, and still managed to make $131,953 at 18 doing this
+- [ ] [2026-11-26](https://www.youtube.com/watch?v=OyI8Tw1_JU4) The EASIEST Niches to Generate Leads for that NO ONE is Targeting (remote service arbitrage)
+- [ ] [2026-11-26](https://www.youtube.com/watch?v=idFPDATwIRI) How we Speed-ran $0 to $10k/mo in 2.5 months with Remote Cleaning
+- [ ] [2026-11-24](https://www.youtube.com/watch?v=vMO4-MJNbdI) How Davis Started a 6-Figure Remote Cleaning Business While Working 60hrs/Week
+- [ ] [2026-11-23](https://www.youtube.com/watch?v=KmzC2fYvbDw) i charge local businesses $15k and it takes me 2hrs lol
+- [ ] [2026-11-22](https://www.youtube.com/watch?v=8ugyyrxDRJY) I Ranked My Business #1 On Google In 4 Days (and got my first leads)
+- [ ] [2026-11-22](https://www.youtube.com/watch?v=X6FC4Iuoaoc) i dont care about life and thats why i'm rich
+- [ ] [2026-11-20](https://www.youtube.com/watch?v=baghHNbQdgc) How to Block ALL Spam Calls from your Google Business Profile
+- [ ] [2026-11-19](https://www.youtube.com/watch?v=xlyXzwmihTA) How Nikola Started a $60k/mo Construction Business from his Laptop (in 7 months)
+- [ ] [2026-11-18](https://www.youtube.com/watch?v=v7mQUge1oA8) These 5 Minute Drop-Servicing Websites make me $15.9k/mo Passively
 - [ ] [2026-11-18](https://www.youtube.com/watch?v=w8rJrmdLkYs) after 5 years of being broke, I cracked the code to “f*ck you money”
 - [x] [2026-11-16](https://www.youtube.com/watch?v=SOUF1oObJYk) [I Found The Most Profitable Drop-servicing Niche and NO ONE is Doing it](eric/SOUF1oObJYk/src.md)
 - [ ] [2026-11-15](https://www.youtube.com/watch?v=M8dvZUDt2P4) Speed-running $0 to $10k/mo with a "fake" plumbing company (just copy me and hit it next month)
@@ -283,6 +295,11 @@ every unticked line.
 
 ## marcus — <https://www.youtube.com/@marcusmilxn>
 
+- [ ] [2026-11-29](https://www.youtube.com/watch?v=T7lEboxFFko) I tested 5 service arbitrage niches to find the most profitable one (here's the data)
+- [ ] [2026-11-26](https://www.youtube.com/watch?v=Ahq9zO50lQ0) why I quit my job to run a plumbing company I never work at
+- [ ] [2026-11-24](https://www.youtube.com/watch?v=LtFyZokS4Vg) here's what your first 30 days in service arbitrage actually look like, week by week
+- [ ] [2026-11-22](https://www.youtube.com/watch?v=FJdg21KYX1I) How I Rank a Google Business Profile From Zero to Page 1 in 7 Days (Full Walkthrough)
+- [ ] [2026-11-19](https://www.youtube.com/watch?v=VdwQSIqi6vA) I Built a Fake Plumbing Company to $30k/mo, Here's the Full Playbook (2027)
 - [ ] [2026-11-11](https://www.youtube.com/watch?v=wWm-J8H36GY) Someone Called My “Fake” Plumbing Business (I picked up)
 - [ ] [2026-11-08](https://www.youtube.com/watch?v=Zv9ZtoHwT-Q) I Launched a Google Business Profile Across the Country
 - [ ] [2026-10-29](https://www.youtube.com/watch?v=2fuWKtN9HSU) i built a “fake” plumbing business that makes $30k/mo
@@ -308,6 +325,11 @@ every unticked line.
 
 ## zach — <https://www.youtube.com/@zachpeters0n>
 
+- [ ] [2026-11-30](https://www.youtube.com/watch?v=TiHCBNKPSOA) This Seo strategy should be illegal
+- [ ] [2026-11-28](https://www.youtube.com/watch?v=Zdpzlairl-o) Outrank 99% of Local businesses in less than a month
+- [ ] [2026-11-24](https://www.youtube.com/watch?v=hDH9DaqjX40) Did Google Just Cook Local SEO in 2027?
+- [ ] [2026-11-20](https://www.youtube.com/watch?v=tW471zQDF0g) Rank Top 3 on Google so fast your Competition thinks you Hacked it
+- [ ] [2026-11-18](https://www.youtube.com/watch?v=_7BaY-NJuus) spilling the Local Seo game the gurus gatekeep
 - [ ] [2026-11-17](https://www.youtube.com/watch?v=I5xY9AgllLY) best your competitors on Google with simple local Seo strategy
 - [ ] [2026-11-16](https://www.youtube.com/watch?v=K_bDhPz1CuI) rank higher on Google by citing gbp categories and services
 - [ ] [2026-11-16](https://www.youtube.com/watch?v=KaHIlhdxsS4) rank your service business higher on AI search with simple strategy
@@ -550,6 +572,12 @@ every unticked line.
 
 ## matt — <https://www.youtube.com/@Matt_Gazda>
 
+- [ ] [2026-11-29](https://www.youtube.com/watch?v=fuMsX8NFU2U) Verify Any Google Business Profile, Any Niche, Anywhere (Full Tutorial)
+- [ ] [2026-11-28](https://www.youtube.com/watch?v=abokBQIVJ_E) I got called R*tarded growing up (500k this year)
+- [ ] [2026-11-26](https://www.youtube.com/watch?v=_J90tlQ51Zg) My GMBs Hit #1 Every Single Time. Steal My 6 Steps
+- [ ] [2026-11-25](https://www.youtube.com/watch?v=BYPNjHMWss8) I went from 0 to 500k in a year exploiting Mexican plumbers and hardworking Asians
+- [ ] [2026-11-23](https://www.youtube.com/watch?v=apGYt6tblBo) Exploiting Plumbers Made Me $500K This Year (Drop Servicing Masterclass)
+- [ ] [2026-11-19](https://www.youtube.com/watch?v=srrkXvSGPts) Liel $10K in 17 Days, So He Dropped Out of College
 - [x] [2026-11-17](https://www.youtube.com/watch?v=0IRfNgq_4zY) [The Real Reason Your GMB's Keep Getting Suspended](matt/0IRfNgq_4zY/src.md)
 - [ ] [2026-11-16](https://www.youtube.com/watch?v=8s3qIkaCABs) How Sam Made $12K in His Second Month Drop Servicing (No Skills Needed
 - [ ] [2026-11-12](https://www.youtube.com/watch?v=rkB-cnYS4U0) Google Review Methods Tier List: S Tier Makes Me $70K/Month Drop Servicing
