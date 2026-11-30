@@ -66,6 +66,8 @@ this list does not.
   - [2026-09-18](https://docs.google.com/document/d/1k5ZFhdIfE0zS-WIiUjTP3-6kZqQy3TOcEQIn1esvXBs/edit?tab=t.0) — the plumber onboarding script
 - research:
   - [2026-09-18](https://chatgpt.com/share/6aacb045-ac9c-83eb-a97d-8624c616a763)
+- web pages, saved by hand under `web/`:
+  - [2025-04-13](https://www.reddit.com/r/localseo/comments/1jy0oat/lets_talk_about_ctr_manipulation_for_gmb_whats/) — r/localseo on CTR manipulation for GMB
 
 ### What pulling has cost
 - what the recordings show, as `playbook watch` read it: 46 recordings, $9.67 in all

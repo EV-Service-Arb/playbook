@@ -681,6 +681,9 @@ fn source_key(url: &str) -> Option<String> {
 	if url.contains("youtube.com/watch") {
 		return Some(format!("youtube:{}", param("v")?));
 	}
+	if url.contains("reddit.com/") {
+		return Some(format!("reddit:{}", url.split_once("/comments/")?.1.split('/').next()?)); // a comment's permalink is its thread's
+	}
 	if url.contains("skool.com/") && url.contains("/classroom") {
 		return Some(format!("skool:{}", param("md").or_else(|| url.split('?').next()?.rsplit('/').next())?)); // a module is its classroom path's last segment
 	}
