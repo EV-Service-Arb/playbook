@@ -46,7 +46,7 @@
           gitignore.extra = "knowledge/references/**/recording.*\n!.claude/\n.claude/*\n!.claude/CLAUDE.md";
           jobs.errors.augment = [{ name = "check"; program = check; }];
           jobs.warnings.augment = [{ name = "digested"; program = digested; }];
-          containerRelease = { registry = "ghcr.io/ev-service-arb"; lfs = false; }; # the image takes only markdown; the media is 17G
+          containerRelease = { lfs = false; }; # the image takes only markdown; the media is 17G
         };
         readme = v_flakes.readme-fw {
           inherit pkgs;
@@ -91,9 +91,14 @@
         };
         containerStd = v_flakes.container.implement {
           inherit pkgs;
-          pname = "playbook_web";
           containers."" = {
             port = pkgs.lib.toInt port;
+            secretEnv = {
+              PANEL_ASSERTION_KEYS = "required";
+              SENTRY_DSN = "optional";
+              CONCIERGE_CLIENT_SECRET = "optional"; # rendered, read by nothing since the conductor took sign-in (dd9ee90)
+              PUBLIC_URL = "optional"; # rendered, read by nothing since the conductor took sign-in (dd9ee90)
+            };
             mounts = [ "/data" ];
             sqlite = [ "/data/mcp.db" ];
             healthPath = "/health";
