@@ -1,6 +1,6 @@
 //! Calls the server as the conductor's forward does: one signed assertion per request, naming the member.
 
-use std::path::PathBuf;
+use std::{collections::BTreeMap, path::PathBuf};
 
 use axum::{
 	Router,
@@ -154,7 +154,16 @@ fn member(sub: &str) -> Principal {
 async fn document(app: &Router) -> Value {
 	let (status, text) = get(app, Principal::Conductor, "/openapi.json", json!({})).await;
 	assert_eq!(status, StatusCode::OK, "{text}");
-	serde_json::from_str(&text).unwrap()
+	sorted(serde_json::from_str(&text).unwrap())
+}
+
+/// Keys in one order whether or not feature unification turned on serde_json's `preserve_order` (genai, through ask_llm).
+fn sorted(v: Value) -> Value {
+	match v {
+		Value::Object(m) => Value::Object(m.into_iter().map(|(k, v)| (k, sorted(v))).collect::<BTreeMap<_, _>>().into_iter().collect()),
+		Value::Array(a) => Value::Array(a.into_iter().map(sorted).collect()),
+		v => v,
+	}
 }
 
 /// `GET path?query`, asserted for `principal` as the conductor signs it: the path, never the query.
