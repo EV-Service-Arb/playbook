@@ -18,7 +18,7 @@ profile is appealed at once, on its own, with documents that match it, which win
 
 - several profiles share one `.com` domain, each on a subdomain of its own carrying its own NAP
   > one domain to pay for. if google links profiles by their domain, they share its fate: nobody has measured that
-  - switch all to sub-domains // [site_conductor#117](https://github.com/EV-Service-Arb/site_conductor/issues/117)
+  - switch all to sub-domains // [conductor#117](https://github.com/EV-Service-Arb/conductor/issues/117)
     <!--2026-11-18 Valera says 1σ-->
   - Matt Gazda: reusing a domain, use subdomains — "this is actually meta right now" — with a different NAP on each
     <!--2026-11-17 says 1σ https://www.youtube.com/watch?v=0IRfNgq_4zY&t=167-->

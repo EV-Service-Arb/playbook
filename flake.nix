@@ -8,7 +8,7 @@
   };
   outputs = { self, v_flakes, browser_manipulation }:
     let
-      # the first of this repository's ten in SA_PORT_RANGE: site_conductor's docs/port_range.md
+      # the first of this repository's ten in SA_PORT_RANGE: conductor's docs/port_range.md
       SA_PORTS = 52830;
       inherit (v_flakes) flake-utils pre-commit-hooks;
     in

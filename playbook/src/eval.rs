@@ -20,7 +20,7 @@ use sha2::{Digest, Sha256};
 
 const ANSWER_MODEL: &str = "claude-sonnet-5-5";
 const JUDGE_MODEL: &str = "claude-sonnet-5-5";
-/// The conductor's assertion key and its public half: the bytes 0..31, for this machine alone (site_conductor's `scripts/local-stack.sh`).
+/// The conductor's assertion key and its public half: the bytes 0..31, for this machine alone (conductor's `scripts/local-stack.sh`).
 const ASSERTION_KEY: &str = "local:AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=";
 const ASSERTION_KEYS: &str = "local:A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=";
 /// Where the eval's OAuth client is sent back to: never listened on, the code is read off the redirect.
@@ -64,7 +64,7 @@ pub fn run(root: &Path, against: Option<String>, info: Option<String>, whole: bo
 
 	let out = PathBuf::from(OUT).join(SystemTime::now().duration_since(UNIX_EPOCH).expect("the clock is past 1970").as_secs().to_string());
 	std::fs::create_dir_all(out.join(".claude")).unwrap_or_else(|e| panic!("{}: {e}", out.display())); // each answer's claude config and plugin copy
-	let conductor = PathBuf::from(std::env::var_os("PANEL_BIN").expect("PANEL_BIN is unset: the conductor binary each side answers through, e.g. site_conductor's target/debug/panel"));
+	let conductor = PathBuf::from(std::env::var_os("PANEL_BIN").expect("PANEL_BIN is unset: the conductor binary each side answers through, e.g. conductor's target/debug/panel"));
 	let bins: Vec<PathBuf> = sides.iter().map(|s| build(root, s)).collect();
 	let servers: Vec<Server> = sides.iter().zip(&bins).map(|(s, bin)| serve(bin, &conductor, s.name, &cases, &out)).collect();
 

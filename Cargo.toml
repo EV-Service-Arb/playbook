@@ -19,8 +19,8 @@ libsql-rusqlite = "0.9.30" # `playbook` links libsql through social_networks_ada
 regex = "1.13.2"
 regex-syntax = "0.8.12"
 rusqlite = { version = "0.40.2", features = ["bundled"] }
-sa_auth = { git = "https://github.com/EV-Service-Arb/site_conductor", branch = "main", features = ["axum"] }
-sa_core = { git = "https://github.com/EV-Service-Arb/site_conductor", branch = "main", features = ["api"] }
+sa_auth = { git = "https://github.com/EV-Service-Arb/conductor", branch = "main", features = ["axum"] }
+sa_core = { git = "https://github.com/EV-Service-Arb/conductor", branch = "main", features = ["api"] }
 schemars = "1.2.3"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
