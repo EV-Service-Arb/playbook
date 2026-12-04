@@ -12,7 +12,7 @@ regex.workspace = true
 regex-syntax.workspace = true
 rusqlite.workspace = true
 sa_auth.workspace = true
-sa_core.workspace = true
+sa_wire.workspace = true
 schemars.workspace = true
 serde.workspace = true
 serde_json = { workspace = true, features = ["preserve_order"] } # the document's parameters in their declared order, whatever else the build selects

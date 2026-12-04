@@ -7,7 +7,7 @@ use axum::{
 };
 use ev_lib::api::{ErrorCode, JsonSchema, Params, Refusal, Route};
 use sa_auth::{Gate, Mcp, User};
-use sa_core::agent::Tool;
+use sa_wire::agent::Tool;
 use serde::{Deserialize, Serialize};
 
 use crate::{
