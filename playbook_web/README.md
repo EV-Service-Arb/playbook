@@ -7,8 +7,7 @@ The playbook's data for members: three operations behind the conductor that answ
 reads nothing from disk per request, nothing else of the repo reaches the image, and nothing is served that fails a
 check. `knowledge/references/cases/` states no source and no date, so it stays out.
 
-They are the instruments of the `service-arb` skill, which `plugin/` ships with the conductor's `/mcp` address
-(`docs/ARCHITECTURE.md#answering`).
+They are the instruments of the skill in `plugin/` (`docs/ARCHITECTURE.md#answering`).
 
 ## Operations
 

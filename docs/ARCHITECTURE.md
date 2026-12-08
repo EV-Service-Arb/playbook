@@ -171,10 +171,9 @@ rolodex's `venues/` tree; nothing here duplicates that.
 ## Answering
 
 ```
-.claude-plugin/marketplace.json   the one marketplace: Claude Code, claude.ai and Codex all read it
-plugin/                           the procedure: what a member installs, the owner as well
-├─ skills/service-arb/            how to answer, in the terms of the three tools; who to refer someone to
-└─ .claude-plugin/plugin.json · .mcp.json   where the data is: the `playbook` server, the conductor's `/mcp`; Codex reads these too
+.claude-plugin/marketplace.json   the one marketplace, Claude Code's, claude.ai's and Codex's: `service-arb` from the conductor's `plugin` branch
+plugin/skills/service-arb/        the procedure: how to answer, in the terms of the three tools; who to refer someone to.
+                                  The conductor's `service-arb` plugin ships it as its `playbook` skill, beside its `/mcp`
 playbook_web/                     the data: search · read · guide, operations the conductor's `/mcp` lists as tools (`sa:playbook:mcp:use`), every call logged
   └─ compiles knowledge/, bakes in its README.md, structured/ and references/**/*.md
 skills/                           ingest · ops: upkeep, run from a checkout; .claude/skills links here
@@ -188,11 +187,11 @@ search, anecdote against rule, the write-up. Tool descriptions say what a tool r
 answer.
 
 The checkout has no `service-arb` skill of its own: the owner installs the plugin as a member does,
-and tries unreleased skill text with `claude --plugin-dir plugin` or `playbook eval`.
+and tries unreleased skill text with `playbook eval`.
 
 Members use the knowledge on their own tokens and never get the repo. What the server does, and how,
-is in `playbook_web/README.md`. The marketplace needs this repo public; were it to go private,
-`plugin/` moves to a public repo of its own.
+is in `playbook_web/README.md`. The conductor's plugin build reads the skill from this repo's `main`, so it
+stays public.
 
 ## LFS
 

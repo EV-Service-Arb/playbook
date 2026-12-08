@@ -258,7 +258,7 @@ struct Server {
 	children: Vec<Child>,
 	/// the conductor's `/mcp`
 	url: String,
-	/// what the side's rev ships members
+	/// the side's `plugin/`: its skill
 	plugin: PathBuf,
 	/// each case's member's bearer at `/mcp`, by case id
 	bearers: Vec<(String, String)>,
@@ -328,12 +328,6 @@ fn extract(root: &Path, rev: &str, dir: &Path, paths: &[&str]) {
 fn serve(bin: &Path, conductor: &Path, side: &str, cases: &[Case], out: &Path) -> Server {
 	let dir = bin.parent().expect("built into its side's dir");
 	let plugin = dir.join("plugin");
-	let mcp = read_json(&plugin.join(".mcp.json"));
-	let servers = mcp["mcpServers"].as_object().expect("the plugin's .mcp.json holds `mcpServers`");
-	assert!(
-		servers.values().all(|s| s["url"].as_str().is_some_and(|u| u.ends_with("/mcp"))),
-		"the {side} side's plugin predates the conductor's /mcp: compare against a rev at or after it (--against)"
-	);
 	let free = || TcpListener::bind("127.0.0.1:0").and_then(|l| l.local_addr()).expect("a free port").port();
 	let log = |name: &str| {
 		let f = std::fs::File::create(out.join(format!("{side}-{name}.log"))).expect("the run dir was just made");
@@ -523,26 +517,18 @@ fn follow(agent: &ureq::Agent, origin: &str, cookies: &mut Vec<(String, String)>
 	panic!("{url}: past 8 redirects");
 }
 
-fn read_json(p: &Path) -> Value {
-	serde_json::from_str(&std::fs::read_to_string(p).unwrap_or_else(|e| panic!("{}: {e}", p.display()))).unwrap_or_else(|e| panic!("{}: {e}", p.display()))
-}
-
 fn ask(c: &Case, side: &Side, server: &Server, out: &Path) -> Answered {
 	let cfg = |role: &str| out.join(".claude").join(format!("{}-{}-{role}", c.id, side.name));
 	let bearer = &server.bearers.iter().find(|(id, _)| *id == c.id).expect("serve signs every case in").1;
-	// the plugin as shipped, but for where its server is and whose bearer it carries
+	// the side's skill in a plugin of its own, connected to the side's server with the case's bearer
 	let copy = cfg("plugin");
 	let status = Command::new("cp").arg("-rT").arg(&server.plugin).arg(&copy).status().expect("cp runs");
 	assert!(status.success(), "copying {} to {}", server.plugin.display(), copy.display());
-	let name = read_json(&copy.join(".claude-plugin/plugin.json"))["name"].as_str().expect("a plugin names itself").to_owned();
-	let mut mcp = read_json(&copy.join(".mcp.json"));
-	let servers = mcp["mcpServers"].as_object_mut().expect("the plugin's .mcp.json holds `mcpServers`");
-	assert_eq!(servers.len(), 1, "the {} side's plugin connects one server", side.name);
-	let (key, entry) = servers.iter_mut().next().expect("asserted one");
-	entry["url"] = json!(server.url);
-	entry["headers"] = json!({ "Authorization": format!("Bearer {bearer}") });
-	let tools = format!("mcp__plugin_{name}_{key}");
+	std::fs::create_dir_all(copy.join(".claude-plugin")).expect("the copy was just made");
+	std::fs::write(copy.join(".claude-plugin/plugin.json"), json!({ "name": "playbook" }).to_string()).expect("the copy was just made");
+	let mcp = json!({ "mcpServers": { "playbook": { "type": "http", "url": server.url, "headers": { "Authorization": format!("Bearer {bearer}") } } } });
 	std::fs::write(copy.join(".mcp.json"), mcp.to_string()).expect("the copy was just made");
+	let tools = "mcp__plugin_playbook_playbook";
 	// a member's client has the Skill tool; nothing else of Claude Code's would answer from the playbook
 	let args: Vec<String> = [
 		"--plugin-dir",

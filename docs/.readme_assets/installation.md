@@ -1,6 +1,6 @@
-The playbook is the `service-arb` plugin: a skill that says how to answer, and the `playbook`
-server it answers from: the Service-Arb panel's MCP server at `https://sa.evinvest.ltd/mcp`, whose
-`playbook_*` tools read the playbook beside the panel's own `search` and `call`. Any member granted
+The playbook is in the `service-arb` plugin: its `playbook` skill says how to answer, and the plugin's
+`service-arb` server, the Service-Arb panel's MCP server at `https://sa.evinvest.ltd/mcp`, holds the
+`playbook_*` tools it answers from. Any member granted
 `sa:playbook:mcp:use` can install it in Claude Code, Codex, claude.ai or ChatGPT. There is no key to
 copy between devices: each one signs in through the panel in the browser.
 
@@ -38,7 +38,7 @@ every call.
 | the client reports `access_denied` | **Cancel** was pressed. Sign in again |
 | the client asks you to sign in again | normal: your panel session ended. Sign in again |
 | `over_budget`: "…has used today's … bytes" | the daily reading budget is spent; it resets at 00:00 UTC |
-| the playbook's tools listed twice, under `service-arb` and under `playbook` | a server added by hand before the plugin is still there: `claude mcp remove service-arb`, `codex mcp remove service-arb`, or delete the `Service Arb` connector |
+| the playbook's tools listed twice | a server added by hand before the plugin is still there: `claude mcp remove service-arb`, `codex mcp remove service-arb`, or delete the `Service Arb` connector |
 | Claude Code lists both `service-arb@ev-service-arb` and `service-arb@synced` | installed in Claude Code and on claude.ai both: `claude plugin uninstall service-arb@ev-service-arb` |
 | an old `sa.valeratrades.com` or `service-arb.valeratrades.com` entry | that address is gone: remove it as in the row above, then step 1 |
 | answers that ignore the playbook's sources | the skill is not installed or not on: in ChatGPT without Skills, see its section |

@@ -15,9 +15,9 @@ A knowledge base on service arbitrage — running Google Business Profiles into 
 <h2>Installation</h2>
 </summary>
 
-The playbook is the `service-arb` plugin: a skill that says how to answer, and the `playbook`
-server it answers from: the Service-Arb panel's MCP server at `https://sa.evinvest.ltd/mcp`, whose
-`playbook_*` tools read the playbook beside the panel's own `search` and `call`. Any member granted
+The playbook is in the `service-arb` plugin: its `playbook` skill says how to answer, and the plugin's
+`service-arb` server, the Service-Arb panel's MCP server at `https://sa.evinvest.ltd/mcp`, holds the
+`playbook_*` tools it answers from. Any member granted
 `sa:playbook:mcp:use` can install it in Claude Code, Codex, claude.ai or ChatGPT. There is no key to
 copy between devices: each one signs in through the panel in the browser.
 
@@ -55,7 +55,7 @@ every call.
 | the client reports `access_denied` | **Cancel** was pressed. Sign in again |
 | the client asks you to sign in again | normal: your panel session ended. Sign in again |
 | `over_budget`: "…has used today's … bytes" | the daily reading budget is spent; it resets at 00:00 UTC |
-| the playbook's tools listed twice, under `service-arb` and under `playbook` | a server added by hand before the plugin is still there: `claude mcp remove service-arb`, `codex mcp remove service-arb`, or delete the `Service Arb` connector |
+| the playbook's tools listed twice | a server added by hand before the plugin is still there: `claude mcp remove service-arb`, `codex mcp remove service-arb`, or delete the `Service Arb` connector |
 | Claude Code lists both `service-arb@ev-service-arb` and `service-arb@synced` | installed in Claude Code and on claude.ai both: `claude plugin uninstall service-arb@ev-service-arb` |
 | an old `sa.valeratrades.com` or `service-arb.valeratrades.com` entry | that address is gone: remove it as in the row above, then step 1 |
 | answers that ignore the playbook's sources | the skill is not installed or not on: in ChatGPT without Skills, see its section |
@@ -113,8 +113,8 @@ desktop and mobile, gets it, and so does Claude Code.
 2.  **Customize** → **Plugins** → **Discover** → `service-arb` →
     **Add**.
 
-3.  On the plugin’s **Connectors** tab, **Connect** `playbook`, and sign
-    in.
+3.  On the plugin’s **Connectors** tab, **Connect** `service-arb`, and
+    sign in.
 
 4.  A `Service Arb` custom connector added before the plugin goes:
     bottom left, your name → **Settings** → **Connectors**, and remove
@@ -136,13 +136,13 @@ Sign in again: **Connect** on the plugin’s connector.
 Connects one device: run it on each.
 
 ``` sh
-claude plugin marketplace add EV-Service-Arb/playbook --sparse .claude-plugin plugin
+claude plugin marketplace add EV-Service-Arb/playbook --sparse .claude-plugin
 claude plugin install service-arb@ev-service-arb
 claude mcp remove service-arb  # only if you added the server by hand before
 ```
 
-`--sparse` fetches the plugin alone, not the whole knowledge base. Then
-in Claude Code: `/mcp` → `plugin:service-arb:playbook` →
+`--sparse` fetches the marketplace alone, not the whole knowledge base.
+Then in Claude Code: `/mcp` → `plugin:service-arb:service-arb` →
 **Authenticate**. Sign in again the same way.
 
 Installed on claude.ai already: Claude Code has it as
@@ -166,15 +166,15 @@ Connects one device: run it on each. Needs a Codex with `codex plugin`:
 `codex update`.
 
 ``` sh
-codex plugin marketplace add EV-Service-Arb/playbook --sparse .claude-plugin --sparse plugin
-codex plugin add service-arb@ev-service-arb
-codex mcp login playbook
 codex mcp remove service-arb  # only if you added the server by hand before
+codex plugin marketplace add EV-Service-Arb/playbook --sparse .claude-plugin
+codex plugin add service-arb@ev-service-arb
+codex mcp login service-arb
 ```
 
-`--sparse` fetches the plugin alone: without it Codex downloads the
+`--sparse` fetches the marketplace alone: without it Codex downloads the
 whole knowledge base, gigabytes. Start a new session afterwards. Sign in
-again: `codex mcp login playbook`. Updates:
+again: `codex mcp login service-arb`. Updates:
 `codex plugin marketplace upgrade ev-service-arb`.
 
 
@@ -186,15 +186,15 @@ again: `codex mcp login playbook`. Updates:
 <!-- markdownlint-restore -->
 
 ## Usage
-Ask about service arbitrage as usual; with `service-arb` installed, its skill answers from the playbook, citing the dated source of each claim. To hold a conversation to the playbook, say so ("answer from service-arb"); in Claude Code, `/service-arb:service-arb` does the same.
+Ask about service arbitrage as usual; with `service-arb` installed, its `playbook` skill answers from the playbook, citing the dated source of each claim. To hold a conversation to the playbook, say so ("answer from service-arb"); in Claude Code, `/service-arb:playbook` does the same.
 
-The skill's instruments, the `playbook` server's tools:
+The skill's instruments, the `service-arb` server's tools:
 
 | tool | returns |
 |---|---|
-| `search(pattern, scope?, screen?)` | matching passages: the manual first, then the course, then calls, videos and texts, each kind in its own slots, each labelled with who backs it and what that is worth today |
-| `read(path, header, line?)` | one chapter of a capture or one section of a manual page |
-| `guide(area)` | one page of the manual (`reviews`, `profile/verification`, …), or `people` |
+| `playbook_search(pattern, scope?, screen?)` | matching passages: the manual first, then the course, then calls, videos and texts, each kind in its own slots, each labelled with who backs it and what that is worth today |
+| `playbook_read(path, header, line?)` | one chapter of a capture or one section of a manual page |
+| `playbook_guide(area)` | one page of the manual (`reviews`, `profile/verification`, …), or `people` |
 
 
 

@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "playbook": {
-      "type": "http",
-      "url": "https://sa.evinvest.ltd/mcp",
-      "alwaysLoad": true
-    }
-  }
-}

@@ -4,8 +4,8 @@
   "plugins": [
     {
       "name": "service-arb",
-      "source": "./plugin",
-      "description": "Answers service-arbitrage questions out of the Service-Arb playbook, citing the dated source of each claim"
+      "source": { "source": "url", "url": "https://github.com/EV-Service-Arb/conductor.git", "ref": "plugin" },
+      "description": "Run Service-Arb from Claude: Google Business Profiles and their mail with Google, studies of where to open, sites' leads, the review archive, and the playbook on running GBPs into subcontracted trade work"
     }
   ]
 }
