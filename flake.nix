@@ -142,7 +142,9 @@
         };
 
         devShells.default = pkgs.mkShell {
-          inputsFrom = [ playbook_web ];
+          # not inputsFrom playbook_web: that evaluates its cargoLock, a full clone of every git dependency on each fresh eval
+          nativeBuildInputs = [ pkgs.pkg-config ];
+          buildInputs = pkgs.lib.optionals pkgs.stdenv.hostPlatform.isLinux [ pkgs.openssl ];
           shellHook = pre-commit-check.shellHook + combined.shellHook + ''
             cp -f ${v_flakes.files.treefmt { inherit pkgs; }} ./.treefmt.toml
           '';
