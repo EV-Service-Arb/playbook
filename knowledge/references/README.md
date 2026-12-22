@@ -59,6 +59,10 @@ this list does not.
   - [2026-11-06](https://www.loom.com/share/83a2bc8ce49142a8aec1ce5b3976b98e)
   - [2026-11-13](https://www.loom.com/share/28f60c76396841d39b9afc506a4bf805)
   - [2026-11-20](https://www.loom.com/share/41b6d61558844002ab0ad40951b56546)
+  - [2026-11-28](https://www.loom.com/share/fb21858a8cf648a5a45b57b9708f7191)
+  - [2026-12-04](https://www.loom.com/share/d24f547136b042b3822443bfa9386fcc)
+  - [2026-12-11](https://www.loom.com/share/d411726fba594b0088775753347f5b29)
+  - [2026-12-18](https://www.loom.com/share/83d512d27561436ea5265aafd4e10494)
 - recordings the classroom links to, on hosts that name and date nothing:
   - [2026-09-18](https://player.vimeo.com/video/1079014922) — address video shot in a different location
   - [2026-09-18](https://vocaroo.com/118AEXIqXCDi) — the VA call whose audio the video missed

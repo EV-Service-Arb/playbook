@@ -166,6 +166,7 @@ impl From<Frames> for Pick {
 }
 
 fn main() {
+	rustls::crypto::ring::default_provider().install_default().expect("first install in the process"); // reqwest, through social_networks_adapters, is built without a provider
 	let root = repo_root();
 	let rt = || tokio::runtime::Runtime::new().expect("a runtime builds");
 	match Cli::parse().command {

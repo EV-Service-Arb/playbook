@@ -19,6 +19,7 @@ libsql-rusqlite = "0.9.30" # `playbook` links libsql through social_networks_ada
 regex = "1.13.2"
 regex-syntax = "0.8.12"
 rusqlite = { version = "0.40.2", features = ["bundled"] }
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
 sa_auth = { git = "https://github.com/EV-Service-Arb/conductor", branch = "main", features = ["axum"] }
 sa_wire = { git = "https://github.com/EV-Service-Arb/conductor", branch = "main", features = ["api"] }
 schemars = "1.2.3"
@@ -45,3 +46,8 @@ unused_features = "allow"
 [workspace.lints.clippy]
 if_not_else = "warn"
 integer_division = "warn"
+disallowed_methods = "deny"
+float_cmp = "allow"
+len_zero = "allow"
+undocumented_unsafe_blocks = "warn"
+len_without_is_empty = "allow"

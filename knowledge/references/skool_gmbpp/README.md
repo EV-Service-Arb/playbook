@@ -1,7 +1,7 @@
 # The classroom, as skool serves it
 
 - source: <https://www.skool.com/gmp-passive-profits-5347/classroom>
-- checked: 2026-11-21
+- checked: 2026-12-22
 - written by: `playbook pull skool`, every run
 
 A lesson skool has touched since we captured it is marked `stale` — delete its folder and run
@@ -11,7 +11,7 @@ this again to re-pull it.
 
 - [Introduction](course/01-module-1-introduction/01-introduction/src.md)
 - [How This Model Works](course/01-module-1-introduction/02-how-this-model-works/src.md)
-- [Intro to Software - Not wasting money on numbers](course/01-module-1-introduction/03-intro-to-software-not-wasting-money-on-numbers/src.md)
+- [Intro to Software - Not wasting money on numbers](course/01-module-1-introduction/03-intro-to-software-not-wasting-money-on-numbers/src.md) — **stale**: skool says 2026-12-21
 
 ## Module 2 - Getting Verified
 
@@ -58,3 +58,11 @@ this again to re-pull it.
 - [Suspensions + Re enstatements](course/05-module-5-troubleshooting-advanced-tactics/01-suspensions-re-enstatements/src.md)
 - [Editing Reinstatement Docs](course/05-module-5-troubleshooting-advanced-tactics/02-editing-reinstatement-docs/src.md)
 - [Scaling Out of State/City](course/05-module-5-troubleshooting-advanced-tactics/03-scaling-out-of-state-city/src.md)
+
+## DONE FOR YOU - GMB Verification
+
+- [text my number! lets get it up asap 💪](course/06-done-for-you-gmb-verification/01-text-my-number-lets-get-it-up-asap/src.md)
+
+## DONE FOR YOU - GMB Re-instatement
+
+- [text my number! lets get it up asap 💪](course/07-done-for-you-gmb-re-instatement/01-text-my-number-lets-get-it-up-asap/src.md)
